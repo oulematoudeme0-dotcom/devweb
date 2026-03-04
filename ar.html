@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Galerie Accessoires Femme - Luxury Shop</title>
+    <link rel="stylesheet" href="galerie.css">
+</head>
+<style>
+    /* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #f8f8f8;
+}
+
+/* HEADER */
+header {
+    background-color: #111;
+    color: white;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+/* GALERIE */
+.gallery {
+    padding: 50px 60px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    .gallery {
+        padding: 30px 20px;
+    }
+}
+</style>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">
+        <h1>Ouley Shop</h1>
+    </div>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="produit.html">Femmes</a>
+        <a href="homme.html">Hommes</a>
+        <a href="index.html#accueil">Commander</a>
+        <a href="index.html">Contact</a>
+    </nav>
+</header>
+
+<!-- GALERIE D'IMAGES -->
+<section class="gallery">
+    <div class="gallery-grid">
+        <img src="image copy 33.png" alt="">
+        <img src="image copy 34.png" alt="">
+        <img src="image copy 35.png" alt="">
+        <img src="image copy 36.png" alt="">
+        <img src="image copy 37.png" alt="">
+        <img src="image copy 38.png" alt="">
+        <img src="image copy 39.png" alt="">
+        <img src="image copy 40.png" alt="">
+        <img src="image copy 41.png" alt="">
+        <img src="image copy 42.png" alt="">
+        <img src="image copy 43.png" alt="">
+        <img src="image copy 44.png" alt="">
+        
+    </div>
+</section>
+
+</body>
+</html>
+

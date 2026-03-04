@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Collection Femme - Luxury Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body {
+    background-color: #f8f8f8;
+}
+
+/* HEADER */
+header {
+    background-color: #111;
+    color: white;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(to right, #000, #444);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+/* SECTION */
+.section {
+    padding: 70px 40px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 34px;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+/* GRID PRODUITS */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.card button {
+    padding: 10px 25px;
+    border: none;
+    background-color: #111;
+    color: white;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background-color: gold;
+    color: black;
+}
+
+/* CONTACT */
+.contact {
+    background-color: #111;
+    color: white;
+}
+
+.contact p {
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        margin: 0 10px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .section {
+        padding: 50px 20px;
+    }
+}
+</style>
+<body>
+
+<header>
+    <h1>Ouley Shop</h1>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="">Femmes</a>
+        <a href="homme.html">Hommes</a>
+        <a href="accueil.html">Apropos</a>
+        <a href="index.html#accueil">Commander</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Collection Femme</h2>
+    <p>Élégance • Beauté • Confiance</p>
+    <a href="art.html">
+    <button> voir</button></a>
+</section>
+
+<section id="categories" class="section">
+    <h2>Nos Catégories</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <h3>👗 Robes</h3>
+            <p>Longues, courtes, africaines, soirée</p>
+            
+        </div>
+
+        <div class="card">
+            <h3>👚 Vêtements</h3>
+            <p>Blouses, ensembles, jeans, vestes</p>
+            
+        </div>
+
+        <div class="card">
+            <h3>👜 Sacs</h3>
+            <p>Sacs à main, cabas, bandoulières</p>
+            
+        </div>
+
+        <div class="card">
+            <h3>👠 Chaussures</h3>
+            <p>Escarpins, sandales, baskets</p>
+            
+        </div>
+
+        <div class="card">
+            <h3>💍 Bijoux</h3>
+            <p>Colliers, bracelets, boucles</p>
+        
+        </div>
+
+        <div class="card">
+            <h3>🕶 Accessoires</h3>
+            <p>Lunettes, montres, foulards</p>
+            
+        </div>
+
+        <div class="card">
+            <h3>🧴 Beauté</h3>
+            <p>Parfums, maquillage, soins</p>
+            
+        </div>
+
+        <div class="card">
+            <h3>🛌 Lingerie</h3>
+            <p>Pyjamas, ensembles, nuit</p>
+            
+        </div>
+
+        <div class="card">
+            <h3>💇🏾‍♀️ Perruques</h3>
+            <p>Naturelles, lace wig, extensions</p>
+        
+        </div>
+
+    </div>
+</section>
+
+
+</body>
+</html>

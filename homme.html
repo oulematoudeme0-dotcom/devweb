@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Collection Homme - Luxury Shop</title>
+    <link rel="stylesheet" href="hommes.css">
+</head>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body {
+    background-color: #f2f2f2;
+}
+
+/* HEADER */
+header {
+    background-color: #0d1b2a;
+    color: white;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00b4d8;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(to right, #1b263b, #415a77);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+/* SECTION */
+.section {
+    padding: 70px 40px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 34px;
+    margin-bottom: 50px;
+}
+
+/* GRID */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.card button {
+    padding: 10px 25px;
+    border: none;
+    background-color: #0d1b2a;
+    color: white;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background-color: #00b4d8;
+}
+
+/* CONTACT */
+.contact {
+    background-color: #0d1b2a;
+    color: white;
+    padding: 50px 20px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .section {
+        padding: 50px 20px;
+    }
+}
+</style>
+<body>
+
+<header>
+    <h1>Ouley Shop</h1>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="">Hommes</a>
+        <a href="produit.html">Femmes</a>
+        <a href="index.html">Contact</a>
+        <a href="index.html#accueil">Commander</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Collection Homme</h2>
+    <p>Style • Élégance • Confiance</p>
+    <a href="ar.html">
+        <button style="font-size: 20px; color: #415a77;">voir</button>
+    </a>
+</section>
+
+<section id="categories" class="section">
+    <h2>Nos Catégories</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <h3>👔 Vêtements</h3>
+            <p>T-shirts, chemises, jeans, vestes</p>
+            
+        </div>
+
+        <div class="card">
+            <h3>👞 Chaussures</h3>
+            <p>Mocassins, baskets, chaussures classe</p>
+            
+        </div>
+
+        <div class="card">
+            <h3>⌚ Accessoires</h3>
+            <p>Montres, ceintures, bracelets</p>
+        
+        </div>
+
+        <div class="card">
+            <h3>🎒 Sacs</h3>
+            <p>Sacs à dos, sacs de travail</p>
+            
+        </div>
+
+        <div class="card">
+            <h3>🕶 Lunettes</h3>
+            <p>Lunettes modernes et tendances</p>
+            
+        </div>
+
+        <div class="card">
+            <h3>🧴 Parfums & Soins</h3>
+            <p>Parfums, soins visage, barbe</p>
+    
+        </div>
+
+        <div class="card">
+            <h3>🧢 Casquettes</h3>
+            <p>Sport, chic, urbain</p>
+            
+        </div>
+
+        <div class="card">
+            <h3>💼 Costumes</h3>
+            <p>Costumes élégants et modernes</p>
+            
+        </div>
+
+    </div>
+</section>
+
+
+
+</body>
+</html>

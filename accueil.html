@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>À propos - Ouley Shop</title>
+    <link rel="stylesheet" href="apropos.css">
+</head>
+<style>
+    /* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background-color: #111;
+    color: white;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(to right, #000, #444);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* ABOUT CONTENT */
+.about-content {
+    padding: 70px 60px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.about-content h3 {
+    font-size: 28px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: red;
+}
+
+.about-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-content ul {
+    list-style: disc inside;
+    margin-bottom: 15px;
+}
+
+.about-content ul li {
+    margin-bottom: 10px;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+        color: brown;
+    }
+
+    .about-content {
+        padding: 50px 20px;
+    }
+}
+
+</style>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">
+        <h1>Ouley Shop</h1>
+    </div>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="produit.html">Femmes</a>
+        <a href="homme.html">Hommes</a>
+        <a href="accueil.html">À propos</a>
+        <a href="index.html#accueil">Commander</a>
+        <a href="index.html">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>À propos de Ouley Shop</h2>
+    <p>Découvrez notre histoire, notre vision et notre passion pour la mode.</p>
+</section>
+
+<!-- À PROPOS -->
+<section class="about-content">
+    <div class="content">
+        <h3>Notre Histoire</h3>
+        <p>
+            Ouley  Shop est né de la passion pour la mode et l’élégance. Depuis notre création, 
+            nous nous engageons à proposer des articles tendances et de qualité pour femmes et hommes.
+        </p>
+
+        <h3>Notre Vision</h3>
+        <p>
+            Offrir une expérience shopping unique, alliant style, modernité et accessibilité.  
+            Nous voulons que chaque client se sente spécial et trouve son style unique.
+        </p>
+
+        <h3>Nos Valeurs</h3>
+        <ul>
+            <li>Qualité : Des produits soigneusement sélectionnés</li>
+            <li>Élégance : Un style raffiné pour tous les jours</li>
+            <li>Confiance : Une boutique fiable et transparente</li>
+            <li>Innovation : Toujours à la pointe des tendances</li>
+        </ul>
+
+        <h3>Notre Engagement</h3>
+        <p>
+            Ouley Shop met un point d’honneur à satisfaire ses clients, proposer des produits 
+            durables et créer un environnement shopping moderne et agréable.
+        </p>
+    </div>
+</section>
+
+</body>
+</html>
+

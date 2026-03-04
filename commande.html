@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire de commande - Bamako Gourmet</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            padding: 20px;
+        }
+        form {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 400px;
+            margin: auto;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+             color: red;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        input, select, textarea, button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid gainsboro;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: red;
+            color: white;
+            border: none;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <form action="" >
+        <h2>Passer une commande</h2>
+
+        <label for="nom">Nom complet :</label>
+        <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+
+        <label for="telephone">Téléphone :</label>
+        <input type="tel" id="telephone" name="telephone" placeholder="Ex: +223 -- -- -- --" required>
+
+        <label for="plat">Femmes:</label>
+        <select id="plat" name="plat" required>
+            <option value="">Robe</option>
+            <option value="mafe">sandales</option>
+            <option value="sauce gombo">Lunettes</option>
+            <option value="poulet_yassa">foulards</option>
+            <option value="pizza">bague</option>
+            <option value="carbonara">bracelets</option>
+            <option value="kfc">Colier</option>
+            <option value="sushi">Perruques</option>
+        </select>
+        <label for="Boissons">Hommes</label>
+        <select name="boissons" id="boissons">
+            <option value="jus de mague">Lacoste</option>
+            <option value="jus de bissap">chemises</option>
+            <option value="jus de tamarin">Lunettes</option>
+            <option value="the a la menthe">chaussures</option>
+        </select>
+
+        <label for="quantite">Quantité :</label>
+        <input type="number" id="quantite" name="quantite" min="1" value="1" required>
+
+        <label for="adresse">Adresse de livraison :</label>
+        <textarea id="adresse" name="adresse" rows="3" placeholder="Votre adresse complète" required></textarea>
+
+        <button type="submit">Commander</button>
+    </form>
+
+</body>
+</html>
